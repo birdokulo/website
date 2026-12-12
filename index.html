@@ -42,7 +42,7 @@
           <p><strong>birdokulo</strong> finds addresses on your own server, from the states' official house coordinates and
             OpenStreetMap – for anyone who needs geocoding without sending every address to a third party. It draws its
             own map, too. Free software – everything included, no telemetry.</p>
-          <p class="prompt"><b>version</b> 0.1.1 – early: Berlin and Brandenburg first; the map for Flutter and the web</p>
+          <p class="prompt"><b>version</b> 0.1.2 – early: Berlin and Brandenburg first; the map for Flutter and the web</p>
           <div class="buttons">
             <a class="button primary" href="#install">./install</a>
             <a class="button" href="https://birdokulo.github.io/birdokulo/">./docs</a>
@@ -69,18 +69,19 @@
     <section id="install">
       <div class="wrap">
         <h2>install</h2>
-<pre class="install"><b>$</b> cargo install birdokulo            <i># the geocoder: command line, terminal, API and web app</i>
+<pre class="install"><b>$</b> cargo install birdokulo            <i># the geocoder: command line, terminal, API and web app (alias: birdo)</i>
 <b>$</b> cargo install birdokulo-map-prep   <i># the map's tiles: prepare, pack, serve</i>
 
 <b>$</b> birdokulo build --hk adressen-be.txt --osm brandenburg-latest.osm.pbf --out bb-be.csv
 <b>$</b> birdokulo index --data bb-be.csv --out bb-be.birdokulo
 <b>$</b> birdokulo serve --data bb-be.birdokulo   <i># http://127.0.0.1:18095</i>
 
-<b>$</b> flutter pub add birdokulo_sdk      <i># the map for Flutter: the widget, the engine built for your platform</i>
-<b>$</b> npm install @birdokulo/sdk         <i># the map for the web: WebGPU or WebGL 2, the core as WebAssembly</i></pre>
-        <p>Rust 1.99 or later. Where the data comes from, the API and the map: the
+<b>$</b> flutter pub add birdokulo_sdk      <i># Flutter: search and the map</i>
+<b>$</b> npm install @birdokulo/sdk         <i># the web: search and the map</i></pre>
+        <p>Rust 1.99 or later – or ready to run for macOS, Windows and Linux: <code>cargo binstall birdokulo</code>, or
+          from the release. Where the data comes from, the API and the map: the
           <a href="https://birdokulo.github.io/birdokulo/">documentation</a>. What is new:
-          <a href="https://github.com/birdokulo/birdokulo/releases/tag/v0.1.1">release 0.1.1</a> ·
+          <a href="https://github.com/birdokulo/birdokulo/releases/tag/v0.1.2">release 0.1.2</a> ·
           <a href="https://crates.io/crates/birdokulo">crates.io</a> ·
           <a href="https://pub.dev/packages/birdokulo_sdk">pub.dev</a> ·
           <a href="https://www.npmjs.com/package/@birdokulo/sdk">npm</a>.</p>
