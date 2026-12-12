@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>birdokulo – free, self-hosted geocoding – official address data and OpenStreetMap, in Rust</title>
-  <meta name="description" content="birdokulo: free, self-hosted geocoding – official address data and OpenStreetMap, in Rust. Free software, a falkOSS project, in early development.">
+  <meta name="description" content="birdokulo: free, self-hosted geocoding – official address data and OpenStreetMap, in Rust. Free software, a falkOSS project – version 0.1.">
   <meta name="theme-color" content="#15171A">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="birdokulo">
@@ -26,6 +26,7 @@
       <a href="./" aria-label="birdokulo home"><img src="assets/birdokulo-lockup-on-dark.svg" alt="birdokulo"></a>
       <nav>
         <a href="#what">what</a>
+        <a href="#install">install</a>
         <a href="#name">name</a>
         <a href="#involved">get involved</a>
       </nav>
@@ -38,11 +39,14 @@
         <div>
           <p class="prompt"><b>~$</b> birdokulo --about</p>
           <h1>Free, self-hosted geocoding – official address data and OpenStreetMap, in Rust</h1>
-          <!-- OPEN: two or three sentences – what it is, for whom, why free. -->
-          <p><strong>birdokulo</strong> is free software – everything included, no telemetry.</p>
+          <p><strong>birdokulo</strong> finds addresses on your own server, from the states' official house coordinates and
+            OpenStreetMap – for anyone who needs geocoding without sending every address to a third party. It draws its
+            own map, too. Free software – everything included, no telemetry.</p>
+          <p class="prompt"><b>version</b> 0.1.0 – the first release, early: Berlin and Brandenburg first</p>
           <div class="buttons">
-            <a class="button primary" href="https://github.com/birdokulo/birdokulo/blob/main/docs/spec.md">./spec</a>
-            <a class="button" href="https://github.com/birdokulo">github.com/birdokulo</a>
+            <a class="button primary" href="#install">./install</a>
+            <a class="button" href="https://birdokulo.github.io/birdokulo/">./docs</a>
+            <a class="button" href="https://github.com/birdokulo/birdokulo">github.com/birdokulo</a>
           </div>
         </div>
         <img class="mark" src="assets/birdokulo-mark-on-dark.svg" alt="" width="300" height="300">
@@ -59,6 +63,22 @@
           <div class="cell"><h3>no telemetry</h3><p>Nothing phones home – only connections that are needed or that you start yourself.</p></div>
           <div class="cell"><h3>in the open</h3><p>Issues, plans, reviews and decisions happen in public.</p></div>
         </div>
+      </div>
+    </section>
+
+    <section id="install">
+      <div class="wrap">
+        <h2>install</h2>
+<pre class="install"><b>$</b> cargo install birdokulo            <i># the geocoder: command line, terminal, API and web app</i>
+<b>$</b> cargo install birdokulo-map-prep   <i># the map's tiles: prepare, pack, serve</i>
+
+<b>$</b> birdokulo build --hk adressen-be.txt --osm brandenburg-latest.osm.pbf --out bb-be.csv
+<b>$</b> birdokulo index --data bb-be.csv --out bb-be.birdokulo
+<b>$</b> birdokulo serve --data bb-be.birdokulo   <i># http://127.0.0.1:18095</i></pre>
+        <p>Rust 1.99 or later. Where the data comes from, the API and the map: the
+          <a href="https://birdokulo.github.io/birdokulo/">documentation</a>. What is new:
+          <a href="https://github.com/birdokulo/birdokulo/releases/tag/v0.1.0">release 0.1.0</a> ·
+          <a href="https://crates.io/crates/birdokulo">crates.io</a>.</p>
       </div>
     </section>
 
