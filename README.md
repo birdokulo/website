@@ -22,9 +22,8 @@ python3 -m http.server 8095
 GitHub Pages via `.github/workflows/pages.yml` on every push to `main`. One-time setup: Repo → Settings → Pages →
 Source: **GitHub Actions**.
 
-**OPEN:** the domain (birdokulo.org). Once it points here: set it as custom domain, **Enforce HTTPS**, and add
-`canonical`, `og:url` and an absolute `og:image` to `index.html` and `Canonical:` to `.well-known/security.txt`. Until
-then, `404.html` uses root paths that only resolve under a custom domain.
+Domain: **birdokulo.org** (custom domain in the Pages settings, HTTPS enforced; `www` redirects). `index.html`
+carries `canonical`, `og:url` and an absolute `og:image`, `.well-known/security.txt` its `Canonical:`.
 
 ## Licence
 
